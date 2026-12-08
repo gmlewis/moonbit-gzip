@@ -1,13 +1,13 @@
 name = "gmlewis/gzip"
 
-version = "0.34.21"
+version = "0.35.0"
 
 import {
   "gmlewis/base64@0.16.15",
   "gmlewis/crc32@0.9.3",
   "gmlewis/flate@0.37.0",
   "gmlewis/io@0.23.22",
-  "moonbitlang/x@0.5.9",
+  "moonbitlang/x@0.5.10",
 }
 
 readme = "README.md"

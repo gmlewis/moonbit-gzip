@@ -17,7 +17,7 @@ pub extend CompressionLevel with Compare::{compare}
 ///|
 #deprecated("Use the `<`, `<=`, `>=` and `>` operators instead", skip_current_package=true)
 #doc(hidden)
-pub extend CompressionLevel with Compare::{op_lt, op_le, op_ge, op_gt}
+pub extend CompressionLevel with Compare::{lt, le, ge, gt}
 
 ///|
 pub extend CompressionLevel with Eq::{equal}
